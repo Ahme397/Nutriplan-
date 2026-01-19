@@ -1,8 +1,6 @@
 
 ## 🎯 Project Overview
 
-NutriPlan is a Food, Nutrition & Fitness Planner web application. The HTML and CSS are ready - you need to implement the JavaScript functionality.
-
 ## 📁 Project Structure
 
 ```
