@@ -1,6 +1,3 @@
-# NutriPlan - JavaScript Starter Project
-
-Welcome to the NutriPlan starter project! The design is fully complete - your task is to bring it to life with JavaScript.
 
 ## 🎯 Project Overview
 
